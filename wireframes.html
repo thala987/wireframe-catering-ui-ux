@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wireframe UI/UX — Sistem Informasi Pemesanan Catering &amp; Konsumsi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @media print {
+      .no-print { display: none !important; }
+      .wireframe-card { break-inside: avoid; page-break-inside: avoid; }
+    }
+    .wf-hatch {
+      background-image: repeating-linear-gradient(
+        -45deg,
+        #f3f4f6,
+        #f3f4f6 8px,
+        #e5e7eb 8px,
+        #e5e7eb 16px
+      );
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-800 font-sans">
+  <!-- Top Bar -->
+  <header class="no-print bg-white border-b border-slate-200 sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-wider text-amber-600">Topik 15 • STT Terpadu Nurul Fikri</span>
+        <h1 class="text-lg font-bold text-slate-900">Desain Wireframe UI/UX (Frontend &amp; Backend)</h1>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <a href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-medium bg-amber-600 text-white hover:bg-amber-700">Lihat Frontend</a>
+        <a href="login.html" class="px-3 py-1.5 rounded-lg text-sm font-medium bg-slate-200 text-slate-800 hover:bg-slate-300">Login User</a>
+        <a href="admin/index.html" class="px-3 py-1.5 rounded-lg text-sm font-medium bg-slate-800 text-white hover:bg-slate-900">Lihat Backend (AdminLTE)</a>
+        <button onclick="window.print()" class="px-3 py-1.5 rounded-lg text-sm font-medium border border-slate-300 bg-white hover:bg-slate-50">Cetak / Simpan PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 py-8 space-y-8">
+    <div class="no-print bg-amber-50 border border-amber-200 rounded-xl p-4 text-sm text-amber-900">
+      <strong>Petunjuk Tugas:</strong> Halaman ini berisi <strong>6 Wireframe Low-Fidelity</strong> (melebihi syarat minimal 5 wireframe) yang menjadi acuan desain di Figma dan implementasi prototype DHTML. Kamu dapat langsung melakukan <em>screenshot</em> tiap wireframe ini untuk dimasukkan ke dokumen laporan atau menirunya di Figma.
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+      <!-- WIREFRAME 1: LANDING PAGE & CAROUSEL -->
+      <section class="wireframe-card bg-white rounded-2xl border-2 border-slate-300 shadow-sm overflow-hidden">
+        <div class="bg-slate-800 text-white px-4 py-2.5 flex items-center justify-between">
+          <span class="font-semibold text-sm">Wireframe 1 — Frontend: Landing Page &amp; Carousel</span>
+          <span class="text-xs bg-slate-700 px-2 py-0.5 rounded">Desktop 1440px</span>
+        </div>
+        <div class="p-5 space-y-4 text-xs font-mono text-slate-600">
+          <!-- Navbar -->
+          <div class="border-2 border-slate-400 rounded p-2.5 flex items-center justify-between bg-slate-50">
+            <div class="font-bold border border-slate-400 px-2 py-1">[LOGO] RasaNusantara</div>
+            <div class="flex gap-2">
+              <span class="border border-slate-300 px-2 py-0.5">Beranda</span>
+              <span class="border border-slate-300 px-2 py-0.5">Promo</span>
+              <span class="border border-slate-300 px-2 py-0.5">Menu</span>
+              <span class="border border-slate-300 px-2 py-0.5">Pesan</span>
+              <span class="bg-slate-700 text-white px-2 py-0.5">Login</span>
+            </div>
+          </div>
+          <!-- Carousel Hero -->
+          <div class="border-2 border-slate-400 rounded p-4 wf-hatch relative">
+            <div class="flex items-center justify-between">
+              <div class="w-7 h-7 border-2 border-slate-500 bg-white flex items-center justify-center font-bold">&lt;</div>
+              <div class="text-center space-y-2 max-w-xs bg-white/90 p-3 border border-slate-400 rounded">
+                <div class="font-bold text-sm text-slate-800">[CAROUSEL BANNER SLIDER]</div>
+                <div>Headline Layanan Catering &amp; Konsumsi Acara</div>
+                <div class="inline-block border-2 border-slate-700 px-3 py-1 font-bold">[CTA: Pesan Sekarang]</div>
+              </div>
+              <div class="w-7 h-7 border-2 border-slate-500 bg-white flex items-center justify-center font-bold">&gt;</div>
+            </div>
+            <div class="flex justify-center gap-1.5 mt-3">
+              <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+              <span class="w-2.5 h-2.5 rounded-full border border-slate-600 bg-white"></span>
+              <span class="w-2.5 h-2.5 rounded-full border border-slate-600 bg-white"></span>
+            </div>
+          </div>
+          <!-- Paket Grid -->
+          <div class="space-y-2">
+            <div class="font-bold text-slate-800">[SECTION] Katalog Paket Catering Populer</div>
+            <div class="grid grid-cols-4 gap-2">
+              <div class="border border-slate-400 p-2 space-y-1.5">
+                <div class="h-12 wf-hatch border border-slate-300 flex items-center justify-center">[IMG]</div>
+                <div class="h-2.5 bg-slate-300 w-3/4"></div>
+                <div class="h-2 bg-slate-200 w-1/2"></div>
+                <div class="border border-slate-500 text-center py-0.5">Pilih</div>
+              </div>
+              <div class="border border-slate-400 p-2 space-y-1.5">
+                <div class="h-12 wf-hatch border border-slate-300 flex items-center justify-center">[IMG]</div>
+                <div class="h-2.5 bg-slate-300 w-3/4"></div>
+                <div class="h-2 bg-slate-200 w-1/2"></div>
+                <div class="border border-slate-500 text-center py-0.5">Pilih</div>
+              </div>
+              <div class="border border-slate-400 p-2 space-y-1.5">
+                <div class="h-12 wf-hatch border border-slate-300 flex items-center justify-center">[IMG]</div>
+                <div class="h-2.5 bg-slate-300 w-3/4"></div>
+                <div class="h-2 bg-slate-200 w-1/2"></div>
+                <div class="border border-slate-500 text-center py-0.5">Pilih</div>
+              </div>
+              <div class="border border-slate-400 p-2 space-y-1.5">
+                <div class="h-12 wf-hatch border border-slate-300 flex items-center justify-center">[IMG]</div>
+                <div class="h-2.5 bg-slate-300 w-3/4"></div>
+                <div class="h-2 bg-slate-200 w-1/2"></div>
+                <div class="border border-slate-500 text-center py-0.5">Pilih</div>
+              </div>
+            </div>
+          </div>
+          <!-- Footer -->
+          <div class="border-2 border-slate-400 p-2 text-center bg-slate-100">
+            [FOOTER] Informasi Kontak • Jam Operasional • Alamat Dapur
+          </div>
+        </div>
+      </section>
+
+      <!-- WIREFRAME 2: PROMOSI & FORM PEMESANAN -->
+      <section class="wireframe-card bg-white rounded-2xl border-2 border-slate-300 shadow-sm overflow-hidden">
+        <div class="bg-slate-800 text-white px-4 py-2.5 flex items-center justify-between">
+          <span class="font-semibold text-sm">Wireframe 2 — Frontend: Promosi (Multimedia) &amp; Form Pemesanan</span>
+          <span class="text-xs bg-slate-700 px-2 py-0.5 rounded">Desktop 1440px</span>
+        </div>
+        <div class="p-5 space-y-4 text-xs font-mono text-slate-600">
+          <!-- Promosi Multimedia -->
+          <div class="border-2 border-slate-400 rounded p-3 space-y-2">
+            <div class="font-bold text-slate-800">[SECTION] Promosi Layanan (Gambar + Multimedia + Teks)</div>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="h-28 wf-hatch border-2 border-slate-400 flex flex-col items-center justify-center">
+                <div class="w-8 h-8 rounded-full border-2 border-slate-700 bg-white flex items-center justify-center font-bold">▶</div>
+                <span class="mt-1">[VIDEO / MULTIMEDIA PROMO]</span>
+              </div>
+              <div class="space-y-2 border border-slate-300 p-2">
+                <div class="font-bold">[TEKS PROMOSI PAKET]</div>
+                <div class="h-2 bg-slate-300 w-full"></div>
+                <div class="h-2 bg-slate-300 w-5/6"></div>
+                <div class="h-2 bg-slate-200 w-2/3"></div>
+                <div class="border border-slate-600 inline-block px-2 py-0.5 mt-1">[AUDIO / BROSUR]</div>
+              </div>
+            </div>
+          </div>
+          <!-- Form Pemesanan -->
+          <div class="border-2 border-slate-400 rounded p-3 space-y-2 bg-slate-50">
+            <div class="font-bold text-slate-800">[FORM] Pemesanan Catering &amp; Konsumsi</div>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="border border-slate-400 bg-white p-1.5">Input: Nama Pemesan</div>
+              <div class="border border-slate-400 bg-white p-1.5">Input: No. WhatsApp</div>
+              <div class="border border-slate-400 bg-white p-1.5">Select: Pilih Paket Menu</div>
+              <div class="border border-slate-400 bg-white p-1.5">Input: Jumlah Porsi</div>
+              <div class="border border-slate-400 bg-white p-1.5">Input: Tanggal Acara</div>
+              <div class="border border-slate-400 bg-white p-1.5 font-bold">Auto: Estimasi Total Rp</div>
+            </div>
+            <div class="border border-slate-400 bg-white p-1.5">Textarea: Alamat Pengiriman &amp; Catatan</div>
+            <div class="bg-slate-700 text-white text-center py-1.5 font-bold rounded">[SUBMIT: Kirim Pesanan]</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WIREFRAME 3: LOGIN USER -->
+      <section class="wireframe-card bg-white rounded-2xl border-2 border-slate-300 shadow-sm overflow-hidden">
+        <div class="bg-slate-800 text-white px-4 py-2.5 flex items-center justify-between">
+          <span class="font-semibold text-sm">Wireframe 3 — Frontend: Halaman Login User</span>
+          <span class="text-xs bg-slate-700 px-2 py-0.5 rounded">Auth Page</span>
+        </div>
+        <div class="p-5 text-xs font-mono text-slate-600">
+          <div class="border-2 border-slate-400 rounded p-4 grid grid-cols-2 gap-4 bg-slate-50">
+            <div class="wf-hatch border border-slate-400 rounded p-4 flex flex-col justify-center items-center text-center space-y-2">
+              <div class="w-12 h-12 rounded-full border-2 border-slate-600 bg-white flex items-center justify-center font-bold">LOGO</div>
+              <div class="font-bold text-slate-800">[ILUSTRASI CATERING]</div>
+              <div>Info singkat layanan pemesanan konsumsi acara &amp; kantor</div>
+            </div>
+            <div class="bg-white border border-slate-400 rounded p-4 space-y-2.5">
+              <div class="flex border-b border-slate-300 pb-1.5 gap-3 font-bold">
+                <span class="border-b-2 border-slate-800">Masuk (Login)</span>
+                <span class="text-slate-400">Daftar Akun</span>
+              </div>
+              <div class="border border-slate-400 p-2">Input: Email / Username</div>
+              <div class="border border-slate-400 p-2">Input: Password</div>
+              <div class="flex justify-between text-[11px]">
+                <span>[x] Ingat Saya</span>
+                <span>Lupa Password?</span>
+              </div>
+              <div class="bg-slate-800 text-white text-center py-2 font-bold">[BTN: LOGIN]</div>
+              <div class="border border-dashed border-slate-400 p-1.5 text-center text-[11px]">
+                Demo Quick Access: [User] | [Admin Backend]
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WIREFRAME 4: BACKEND ADMIN DASHBOARD -->
+      <section class="wireframe-card bg-white rounded-2xl border-2 border-slate-300 shadow-sm overflow-hidden">
+        <div class="bg-slate-800 text-white px-4 py-2.5 flex items-center justify-between">
+          <span class="font-semibold text-sm">Wireframe 4 — Backend: Admin Dashboard (AdminLTE)</span>
+          <span class="text-xs bg-slate-700 px-2 py-0.5 rounded">Bootstrap AdminLTE</span>
+        </div>
+        <div class="p-5 text-xs font-mono text-slate-600">
+          <div class="border-2 border-slate-400 rounded overflow-hidden grid grid-cols-4 min-h-[240px]">
+            <!-- Sidebar -->
+            <div class="bg-slate-800 text-slate-200 p-2.5 space-y-2">
+              <div class="font-bold border-b border-slate-600 pb-1.5">[ADMINLTE]</div>
+              <div class="bg-slate-700 p-1 rounded">Dashboard</div>
+              <div class="p-1">CRUD Paket Menu</div>
+              <div class="p-1">CRUD Pesanan</div>
+              <div class="p-1">CRUD Pelanggan</div>
+              <div class="p-1 border-t border-slate-600 mt-4 pt-2">Ke Frontend ↗</div>
+            </div>
+            <!-- Main Content -->
+            <div class="col-span-3 p-3 space-y-3 bg-slate-50">
+              <div class="border border-slate-300 bg-white p-1.5 flex justify-between">
+                <span>[≡] Breadcrumb: Dashboard</span>
+                <span>Admin User ▾</span>
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                <div class="border border-slate-400 bg-white p-2 text-center">
+                  <div class="font-bold text-base">4</div>
+                  <div>Total Paket</div>
+                </div>
+                <div class="border border-slate-400 bg-white p-2 text-center">
+                  <div class="font-bold text-base">3</div>
+                  <div>Pesanan Masuk</div>
+                </div>
+                <div class="border border-slate-400 bg-white p-2 text-center">
+                  <div class="font-bold text-base">Rp 3,3Jt</div>
+                  <div>Estimasi Omzet</div>
+                </div>
+              </div>
+              <div class="border border-slate-400 bg-white p-3 h-24 wf-hatch flex items-center justify-center">
+                [PANEL RINGKASAN PESANAN TERBARU &amp; STATUS PRODUKSI]
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WIREFRAME 5: BACKEND FORM CRUD -->
+      <section class="wireframe-card bg-white rounded-2xl border-2 border-slate-300 shadow-sm overflow-hidden">
+        <div class="bg-slate-800 text-white px-4 py-2.5 flex items-center justify-between">
+          <span class="font-semibold text-sm">Wireframe 5 — Backend: Form CRUD Layanan (3 Modul)</span>
+          <span class="text-xs bg-slate-700 px-2 py-0.5 rounded">Create &amp; Update</span>
+        </div>
+        <div class="p-5 text-xs font-mono text-slate-600">
+          <div class="border-2 border-slate-400 rounded overflow-hidden grid grid-cols-4">
+            <div class="bg-slate-800 text-slate-200 p-2.5 space-y-2">
+              <div class="font-bold border-b border-slate-600 pb-1.5">[SIDEBAR]</div>
+              <div class="p-1">Dashboard</div>
+              <div class="bg-slate-600 p-1 rounded font-bold">CRUD Layanan ▾</div>
+              <div class="pl-2 text-[11px]">• Paket Catering</div>
+              <div class="pl-2 text-[11px]">• Pesanan</div>
+              <div class="pl-2 text-[11px]">• Pelanggan</div>
+            </div>
+            <div class="col-span-3 p-3 space-y-2.5 bg-slate-50">
+              <div class="font-bold text-slate-800">[CARD FORM] Tambah / Edit Data Layanan</div>
+              <div class="bg-white border border-slate-400 p-3 space-y-2">
+                <div class="grid grid-cols-2 gap-2">
+                  <div class="border border-slate-400 p-1.5">Input: Nama Paket / Layanan</div>
+                  <div class="border border-slate-400 p-1.5">Select: Kategori</div>
+                  <div class="border border-slate-400 p-1.5">Input: Harga per Porsi</div>
+                  <div class="border border-slate-400 p-1.5">Select: Status Ketersediaan</div>
+                </div>
+                <div class="border border-slate-400 p-1.5">Textarea: Deskripsi Menu &amp; Komponen</div>
+                <div class="flex gap-2 justify-end">
+                  <span class="border border-slate-500 px-3 py-1">[Reset]</span>
+                  <span class="bg-slate-800 text-white px-3 py-1 font-bold">[Simpan Data]</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WIREFRAME 6: BACKEND TABLE LIST DATA & PENCARIAN -->
+      <section class="wireframe-card bg-white rounded-2xl border-2 border-slate-300 shadow-sm overflow-hidden">
+        <div class="bg-slate-800 text-white px-4 py-2.5 flex items-center justify-between">
+          <span class="font-semibold text-sm">Wireframe 6 — Backend: Table List Data dengan Pencarian</span>
+          <span class="text-xs bg-slate-700 px-2 py-0.5 rounded">Read &amp; Delete + Search</span>
+        </div>
+        <div class="p-5 text-xs font-mono text-slate-600">
+          <div class="border-2 border-slate-400 rounded overflow-hidden grid grid-cols-4">
+            <div class="bg-slate-800 text-slate-200 p-2.5 space-y-2">
+              <div class="font-bold border-b border-slate-600 pb-1.5">[SIDEBAR]</div>
+              <div class="p-1">Dashboard</div>
+              <div class="bg-slate-600 p-1 rounded">List Data (3 Tabel)</div>
+            </div>
+            <div class="col-span-3 p-3 space-y-2.5 bg-slate-50">
+              <div class="flex justify-between items-center gap-2">
+                <span class="font-bold">[TABLE] Daftar Data</span>
+                <div class="flex gap-1">
+                  <span class="border border-slate-400 bg-white px-2 py-1">🔍 Cari data...</span>
+                  <span class="border border-slate-400 bg-white px-2 py-1">Filter ▾</span>
+                </div>
+              </div>
+              <div class="bg-white border border-slate-400">
+                <div class="grid grid-cols-5 bg-slate-200 font-bold p-1.5 border-b border-slate-400">
+                  <span>ID</span>
+                  <span class="col-span-2">Nama / Detail</span>
+                  <span>Status</span>
+                  <span>Aksi</span>
+                </div>
+                <div class="grid grid-cols-5 p-1.5 border-b border-slate-200 items-center">
+                  <span>#001</span>
+                  <span class="col-span-2">Item Data 1</span>
+                  <span>[Aktif]</span>
+                  <span>[Edit][Hapus]</span>
+                </div>
+                <div class="grid grid-cols-5 p-1.5 border-b border-slate-200 items-center">
+                  <span>#002</span>
+                  <span class="col-span-2">Item Data 2</span>
+                  <span>[Aktif]</span>
+                  <span>[Edit][Hapus]</span>
+                </div>
+                <div class="grid grid-cols-5 p-1.5 items-center">
+                  <span>#003</span>
+                  <span class="col-span-2">Item Data 3</span>
+                  <span>[Aktif]</span>
+                  <span>[Edit][Hapus]</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>

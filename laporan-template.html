@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Template Laporan Project UAS — Topik 15 Catering &amp; Konsumsi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @media print {
+      .no-print { display: none !important; }
+      .page-break { page-break-after: always; }
+      body { background: white !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <div class="no-print bg-white border-b border-slate-200 px-6 py-3 flex items-center justify-between sticky top-0 z-20">
+    <div class="text-sm font-semibold text-slate-700">Template Laporan Dokumen UAS (Siap Edit &amp; Cetak ke PDF)</div>
+    <div class="flex gap-2">
+      <a href="index.html" class="px-3 py-1.5 rounded-lg bg-slate-200 text-slate-800 text-sm font-medium">Kembali ke Web</a>
+      <button onclick="window.print()" class="px-4 py-1.5 rounded-lg bg-orange-600 text-white text-sm font-bold">Cetak / Save as PDF</button>
+    </div>
+  </div>
+
+  <div class="max-w-4xl mx-auto my-8 space-y-8">
+    <!-- HALAMAN 1: COVER -->
+    <section class="page-break bg-white p-12 rounded-2xl shadow-sm border border-slate-200 text-center space-y-8 min-h-[780px] flex flex-col justify-between">
+      <div class="space-y-2">
+        <p class="text-sm font-bold uppercase tracking-widest text-slate-500">Laporan Project UAS Desain UI/UX Pemrograman Web</p>
+        <h1 class="text-3xl font-extrabold text-slate-900 leading-tight mt-4">
+          SISTEM INFORMASI PEMESANAN CATERING DAN KONSUMSI
+        </h1>
+        <p class="text-lg font-semibold text-orange-600">(RasaNusantara Catering — Topik Kelompok No. 15)</p>
+      </div>
+
+      <div class="my-8 py-8 border-y border-slate-200 space-y-2 text-sm text-slate-700">
+        <p class="font-bold text-base mb-3">Disusun Oleh Kelompok 15:</p>
+        <p contenteditable="true" class="bg-amber-50/70 inline-block px-4 py-1 rounded border border-dashed border-amber-300">1. [Nama Anggota 1] — [NIM]</p><br>
+        <p contenteditable="true" class="bg-amber-50/70 inline-block px-4 py-1 rounded border border-dashed border-amber-300">2. [Nama Anggota 2] — [NIM]</p><br>
+        <p contenteditable="true" class="bg-amber-50/70 inline-block px-4 py-1 rounded border border-dashed border-amber-300">3. [Nama Anggota 3] — [NIM]</p>
+        <p class="text-xs text-slate-400 mt-2 no-print">*Klik langsung teks nama/NIM di atas untuk mengedit sebelum dicetak ke PDF.</p>
+      </div>
+
+      <div class="space-y-1 text-sm text-slate-600">
+        <p class="font-bold text-slate-900">Dosen Pengampu: Imam Haromain, S.Si., M.Kom</p>
+        <p>Program Studi Sistem Informasi / Teknik Informatika</p>
+        <p class="font-bold text-slate-800">STT Terpadu Nurul Fikri • 2026</p>
+      </div>
+    </section>
+
+    <!-- HALAMAN 2: LINK GITHUB, VIDEO & WIREFRAME -->
+    <section class="page-break bg-white p-10 rounded-2xl shadow-sm border border-slate-200 space-y-6">
+      <h2 class="text-xl font-extrabold border-b pb-2">1. Tautan Project &amp; Video Penggunaan Aplikasi</h2>
+      <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-2 text-sm">
+        <p><strong>Link Repository GitHub:</strong> <span contenteditable="true" class="text-blue-600 underline">https://github.com/[username-kalian]/catering-uiux-project</span></p>
+        <p><strong>Link Video Demo Aplikasi:</strong> <span contenteditable="true" class="text-blue-600 underline">https://youtu.be/[id-video-demo]</span></p>
+        <p><strong>Link Figma Wireframe (Opsional):</strong> <span contenteditable="true" class="text-blue-600 underline">https://www.figma.com/file/[link-figma-kalian]</span></p>
+      </div>
+
+      <h2 class="text-xl font-extrabold border-b pb-2 pt-4">2. Tampilan Wireframe UI/UX (6 Halaman)</h2>
+      <p class="text-sm text-slate-600">Tempelkan hasil screenshot dari halaman <a href="wireframes.html" class="text-orange-600 underline">wireframes.html</a> atau canvas Figma pada bagian di bawah ini:</p>
+      <div class="grid grid-cols-2 gap-4 text-xs text-center text-slate-400">
+        <div class="border-2 border-dashed border-slate-300 rounded-xl p-8">[Screenshot Wireframe 1: Landing Page &amp; Carousel]</div>
+        <div class="border-2 border-dashed border-slate-300 rounded-xl p-8">[Screenshot Wireframe 2: Promosi &amp; Form Pesan]</div>
+        <div class="border-2 border-dashed border-slate-300 rounded-xl p-8">[Screenshot Wireframe 3: Login User]</div>
+        <div class="border-2 border-dashed border-slate-300 rounded-xl p-8">[Screenshot Wireframe 4: Dashboard AdminLTE]</div>
+        <div class="border-2 border-dashed border-slate-300 rounded-xl p-8">[Screenshot Wireframe 5: Form CRUD Layanan]</div>
+        <div class="border-2 border-dashed border-slate-300 rounded-xl p-8">[Screenshot Wireframe 6: Table List Data &amp; Search]</div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 3: SCREENSHOT HASIL PROTOTYPE -->
+    <section class="bg-white p-10 rounded-2xl shadow-sm border border-slate-200 space-y-6">
+      <h2 class="text-xl font-extrabold border-b pb-2">3. Hasil Screenshot Sistem yang Dibangun (DHTML)</h2>
+      <div class="space-y-4 text-xs text-center text-slate-400">
+        <div class="border-2 border-dashed border-slate-300 rounded-xl p-10">[Screenshot Frontend: Landing Page, Carousel &amp; Promosi Multimedia (Tailwind CSS)]</div>
+        <div class="border-2 border-dashed border-slate-300 rounded-xl p-10">[Screenshot Frontend: Katalog Paket, Form Pemesanan &amp; Login User]</div>
+        <div class="border-2 border-dashed border-slate-300 rounded-xl p-10">[Screenshot Backend (AdminLTE): Dashboard + CRUD 1 Paket Catering + Search]</div>
+        <div class="border-2 border-dashed border-slate-300 rounded-xl p-10">[Screenshot Backend (AdminLTE): CRUD 2 Pesanan Konsumsi &amp; CRUD 3 Pelanggan + Search]</div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

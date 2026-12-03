@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RasaNusantara Catering — Sistem Informasi Pemesanan Catering &amp; Konsumsi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#fff7ed',
+              100: '#ffedd5',
+              500: '#f97316',
+              600: '#ea580c',
+              700: '#c2410c',
+              900: '#7c2d12'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-stone-50 text-slate-800 antialiased">
+
+  <!-- Navbar -->
+  <nav class="bg-white/95 backdrop-blur border-b border-stone-200 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-2.5">
+          <span class="w-10 h-10 rounded-xl bg-brand-600 text-white flex items-center justify-center shadow-sm">
+            <i class="fa-solid fa-utensils text-lg"></i>
+          </span>
+          <div>
+            <span class="font-bold text-lg text-slate-900 block leading-tight">RasaNusantara</span>
+            <span class="text-[11px] font-medium text-brand-600 uppercase tracking-wider">Catering &amp; Konsumsi</span>
+          </div>
+        </a>
+
+        <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+          <a href="#beranda" class="hover:text-brand-600 transition">Beranda</a>
+          <a href="#promosi" class="hover:text-brand-600 transition">Promosi</a>
+          <a href="#paket" class="hover:text-brand-600 transition">Paket Menu</a>
+          <a href="#pesan" class="hover:text-brand-600 transition">Form Pesan</a>
+          <a href="wireframes.html" class="hover:text-brand-600 transition">Wireframe</a>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <div id="userNavArea" class="flex items-center gap-2">
+            <a href="login.html" class="px-4 py-2 rounded-xl text-sm font-semibold bg-brand-600 text-white hover:bg-brand-700 transition shadow-sm">
+              <i class="fa-regular fa-user mr-1.5"></i>Login
+            </a>
+          </div>
+          <a href="admin/index.html" class="hidden sm:inline-flex items-center px-3.5 py-2 rounded-xl text-sm font-semibold border border-slate-300 text-slate-700 hover:bg-slate-100 transition">
+            <i class="fa-solid fa-gauge-high mr-1.5 text-slate-500"></i>Admin
+          </a>
+          <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-stone-100" aria-label="Buka menu">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobileMenu" class="hidden md:hidden pb-4 space-y-2 text-sm font-medium">
+        <a href="#beranda" class="block px-3 py-2 rounded-lg hover:bg-stone-100">Beranda</a>
+        <a href="#promosi" class="block px-3 py-2 rounded-lg hover:bg-stone-100">Promosi Multimedia</a>
+        <a href="#paket" class="block px-3 py-2 rounded-lg hover:bg-stone-100">Paket Menu</a>
+        <a href="#pesan" class="block px-3 py-2 rounded-lg hover:bg-stone-100">Form Pemesanan</a>
+        <a href="wireframes.html" class="block px-3 py-2 rounded-lg hover:bg-stone-100">Lihat Wireframe</a>
+        <a href="admin/index.html" class="block px-3 py-2 rounded-lg bg-slate-100 text-slate-800">Panel Backend AdminLTE</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO + CAROUSEL SECTION -->
+  <section id="beranda" class="relative overflow-hidden bg-gradient-to-br from-amber-950 via-brand-900 to-stone-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14">
+      <div class="relative rounded-3xl overflow-hidden border border-white/15 bg-white/5 backdrop-blur-sm shadow-2xl">
+        <!-- Carousel Track -->
+        <div id="carouselTrack" class="flex transition-transform duration-500 ease-out">
+          <!-- Slide 1 -->
+          <div class="w-full flex-shrink-0 grid grid-cols-1 lg:grid-cols-2 items-center gap-8 p-6 sm:p-10 lg:p-12">
+            <div class="space-y-5">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/30 text-amber-200 text-xs font-semibold">
+                <i class="fa-solid fa-fire"></i> Promo Spesial Acara Kampus &amp; Kantor — Diskon 15%
+              </span>
+              <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+                Sajian Catering Higienis untuk Setiap Momen Spesial Anda
+              </h1>
+              <p class="text-amber-100/90 text-base sm:text-lg leading-relaxed">
+                Pesan Nasi Box, Snack Box rapat, Tumpeng syukuran, hingga Prasmanan Royal secara online dengan estimasi harga transparan dan pengiriman tepat waktu.
+              </p>
+              <div class="flex flex-wrap gap-3 pt-1">
+                <a href="#pesan" class="px-6 py-3 rounded-xl bg-brand-500 hover:bg-brand-600 text-white font-bold shadow-lg transition">
+                  <i class="fa-solid fa-basket-shopping mr-2"></i>Pesan Sekarang
+                </a>
+                <a href="#paket" class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold border border-white/20 transition">
+                  Lihat Daftar Paket
+                </a>
+              </div>
+            </div>
+            <div class="flex justify-center">
+              <img src="assets/img/prasmanan.svg" alt="Paket Prasmanan Royal" class="w-full max-w-lg rounded-2xl shadow-2xl border-2 border-white/20">
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="w-full flex-shrink-0 grid grid-cols-1 lg:grid-cols-2 items-center gap-8 p-6 sm:p-10 lg:p-12">
+            <div class="space-y-5">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-200 text-xs font-semibold">
+                <i class="fa-solid fa-box-open"></i> Best Seller Seminar &amp; Rapat Instansi
+              </span>
+              <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+                Nasi Box &amp; Snack Box Hangat, Siap Antar ke Lokasi
+              </h2>
+              <p class="text-amber-100/90 text-base sm:text-lg leading-relaxed">
+                Dikemas rapi dalam kemasan food-grade ramah lingkungan. Cocok untuk kegiatan seminar mahasiswa, workshop perusahaan, maupun acara keluarga.
+              </p>
+              <div class="flex flex-wrap gap-3 pt-1">
+                <a href="#pesan" onclick="selectPaketById('PKT-001')" class="px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold shadow-lg transition">
+                  Pesan Nasi Box (Rp 35.000)
+                </a>
+                <a href="#promosi" class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold border border-white/20 transition">
+                  Tonton Video Promo
+                </a>
+              </div>
+            </div>
+            <div class="flex justify-center">
+              <img src="assets/img/nasibox.svg" alt="Paket Nasi Box Nusantara" class="w-full max-w-lg rounded-2xl shadow-2xl border-2 border-white/20">
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="w-full flex-shrink-0 grid grid-cols-1 lg:grid-cols-2 items-center gap-8 p-6 sm:p-10 lg:p-12">
+            <div class="space-y-5">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-yellow-500/20 border border-yellow-400/30 text-yellow-200 text-xs font-semibold">
+                <i class="fa-solid fa-crown"></i> Paket Tradisional &amp; Syukuran
+              </span>
+              <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+                Tumpeng Kuning &amp; Lauk Lengkap Penuh Makna
+              </h2>
+              <p class="text-amber-100/90 text-base sm:text-lg leading-relaxed">
+                Rayakan peresmian kantor, ulang tahun, dan syukuran wisuda bersama sajian Tumpeng Nusantara racikan bumbu tradisional autentik.
+              </p>
+              <div class="flex flex-wrap gap-3 pt-1">
+                <a href="#pesan" onclick="selectPaketById('PKT-004')" class="px-6 py-3 rounded-xl bg-yellow-500 hover:bg-yellow-600 text-slate-900 font-bold shadow-lg transition">
+                  Pesan Tumpeng Spesial
+                </a>
+              </div>
+            </div>
+            <div class="flex justify-center">
+              <img src="assets/img/tumpeng.svg" alt="Paket Tumpeng Syukuran" class="w-full max-w-lg rounded-2xl shadow-2xl border-2 border-white/20">
+            </div>
+          </div>
+        </div>
+
+        <!-- Prev / Next Buttons -->
+        <button id="prevSlide" aria-label="Slide sebelumnya" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/40 hover:bg-black/70 text-white flex items-center justify-center transition">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button id="nextSlide" aria-label="Slide berikutnya" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/40 hover:bg-black/70 text-white flex items-center justify-center transition">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <!-- Dots -->
+        <div id="carouselDots" class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+          <button data-slide="0" class="w-7 h-2.5 rounded-full bg-brand-500 transition-all" aria-label="Slide 1"></button>
+          <button data-slide="1" class="w-2.5 h-2.5 rounded-full bg-white/40 transition-all" aria-label="Slide 2"></button>
+          <button data-slide="2" class="w-2.5 h-2.5 rounded-full bg-white/40 transition-all" aria-label="Slide 3"></button>
+        </div>
+      </div>
+
+      <!-- Trust Bar -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8 text-center text-sm">
+        <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+          <div class="text-2xl font-extrabold text-amber-300">100%</div>
+          <div class="text-amber-100/80">Bahan Segar &amp; Halal</div>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+          <div class="text-2xl font-extrabold text-amber-300">500+</div>
+          <div class="text-amber-100/80">Acara Kampus &amp; Kantor</div>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+          <div class="text-2xl font-extrabold text-amber-300">Tepat Waktu</div>
+          <div class="text-amber-100/80">Garansi Pengiriman</div>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+          <div class="text-2xl font-extrabold text-amber-300">4.9/5</div>
+          <div class="text-amber-100/80">Kepuasan Pelanggan</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMOSI LAYANAN (GAMBAR, MULTIMEDIA, TEXT) -->
+  <section id="promosi" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Promosi Layanan</span>
+      <h2 class="text-3xl font-extrabold text-slate-900 mt-1">Kenapa Memilih RasaNusantara Catering?</h2>
+      <p class="text-slate-600 mt-2">Gabungan presentasi visual gambar hidangan, video &amp; audio promosi multimedia, serta informasi paket konsumsi lengkap.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <!-- Multimedia Video & Audio Player -->
+      <div class="lg:col-span-7 bg-slate-900 rounded-3xl p-4 sm:p-5 shadow-xl border border-slate-800 text-white space-y-4">
+        <div class="flex items-center justify-between text-xs text-slate-300">
+          <span class="inline-flex items-center gap-1.5 font-semibold text-amber-400">
+            <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span> VIDEO PROMO INTERAKTIF
+          </span>
+          <span id="promoSceneLabel">Scene 1/3 • Dapur Higienis &amp; Pengemasan</span>
+        </div>
+
+        <!-- Animated HTML5 Canvas Promo Video -->
+        <div class="relative rounded-2xl overflow-hidden bg-slate-950 border border-slate-800">
+          <canvas id="promoCanvas" width="720" height="400" class="w-full h-auto block"></canvas>
+          <div class="absolute bottom-3 left-3 right-3 flex items-center gap-3 bg-black/65 backdrop-blur px-3.5 py-2 rounded-xl">
+            <button id="togglePromoVideo" class="w-9 h-9 rounded-lg bg-brand-600 hover:bg-brand-500 text-white flex items-center justify-center transition" aria-label="Play or Pause Video Promo">
+              <i id="promoPlayIcon" class="fa-solid fa-pause"></i>
+            </button>
+            <div class="flex-1">
+              <div class="w-full h-1.5 bg-white/20 rounded-full overflow-hidden">
+                <div id="promoProgressBar" class="h-full bg-amber-400 w-1/3 transition-all duration-150"></div>
+              </div>
+            </div>
+            <div class="flex gap-1.5 text-[11px]">
+              <button onclick="setPromoScene(0)" class="px-2 py-1 rounded bg-white/10 hover:bg-white/20">1</button>
+              <button onclick="setPromoScene(1)" class="px-2 py-1 rounded bg-white/10 hover:bg-white/20">2</button>
+              <button onclick="setPromoScene(2)" class="px-2 py-1 rounded bg-white/10 hover:bg-white/20">3</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- HTML5 Audio Jingle Promosi -->
+        <div class="bg-slate-800/80 rounded-2xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <span class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center">
+              <i class="fa-solid fa-music"></i>
+            </span>
+            <div>
+              <div class="text-sm font-bold">Audio Jingle Promosi RasaNusantara</div>
+              <div class="text-xs text-slate-400">Putar audio sapaan &amp; promo paket konsumsi</div>
+            </div>
+          </div>
+          <audio id="promoAudio" controls class="h-9 max-w-full sm:w-64"></audio>
+        </div>
+      </div>
+
+      <!-- Text & Keunggulan Promosi -->
+      <div class="lg:col-span-5 space-y-5">
+        <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm space-y-4">
+          <span class="inline-block px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-bold">PENAWARAN TERBATAS</span>
+          <h3 class="text-2xl font-extrabold text-slate-900">Gratis Ongkir &amp; Bonus Snack untuk Pemesanan di Atas 100 Porsi!</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Kami melayani kebutuhan konsumsi harian kantor, seminar kampus STT-NF, rapat instansi, hingga resepsi keluarga di wilayah Jabodetabek. Semua menu dimasak langsung oleh koki berpengalaman pada hari acara.
+          </p>
+          <ul class="space-y-2.5 text-sm text-slate-700">
+            <li class="flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+              <span><strong>Custom Menu &amp; Budget:</strong> Paket fleksibel menyesuaikan anggaran panitia acara.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+              <span><strong>Monitoring Status Real-Time:</strong> Pesanan diproses transparan melalui dashboard admin.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+              <span><strong>Sertifikasi Higienis:</strong> Kemasan tertutup rapat, hangat saat diterima.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Mini Gallery Gambar -->
+        <div class="grid grid-cols-4 gap-2.5">
+          <img src="assets/img/nasibox.svg" alt="Galeri Nasi Box" class="rounded-xl border border-stone-200 shadow-sm hover:scale-105 transition">
+          <img src="assets/img/prasmanan.svg" alt="Galeri Prasmanan" class="rounded-xl border border-stone-200 shadow-sm hover:scale-105 transition">
+          <img src="assets/img/snackbox.svg" alt="Galeri Snack Box" class="rounded-xl border border-stone-200 shadow-sm hover:scale-105 transition">
+          <img src="assets/img/tumpeng.svg" alt="Galeri Tumpeng" class="rounded-xl border border-stone-200 shadow-sm hover:scale-105 transition">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KATALOG PAKET CATERING -->
+  <section id="paket" class="py-16 bg-white border-y border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-brand-600">Katalog Layanan</span>
+          <h2 class="text-3xl font-extrabold text-slate-900 mt-1">Pilihan Paket Catering &amp; Konsumsi</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" id="kategoriFilter">
+          <button data-kat="Semua" class="kat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-brand-600 text-white">Semua</button>
+          <button data-kat="Nasi Box" class="kat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-stone-100 text-slate-700 hover:bg-stone-200">Nasi Box</button>
+          <button data-kat="Prasmanan" class="kat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-stone-100 text-slate-700 hover:bg-stone-200">Prasmanan</button>
+          <button data-kat="Snack Box" class="kat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-stone-100 text-slate-700 hover:bg-stone-200">Snack Box</button>
+          <button data-kat="Tumpeng" class="kat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-stone-100 text-slate-700 hover:bg-stone-200">Tumpeng</button>
+        </div>
+      </div>
+
+      <div id="paketGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Rendered by JS from CateringStore -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM PEMESANAN CATERING -->
+  <section id="pesan" class="py-16 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-white rounded-3xl shadow-xl border border-stone-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-brand-700 to-brand-600 px-6 sm:px-10 py-7 text-white">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-200">Formulir Pemesanan Online</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Pesan Catering &amp; Konsumsi Acara</h2>
+        <p class="text-amber-100 text-sm mt-1">Isi detail pesanan Anda. Data pesanan langsung tercatat ke sistem Backend AdminLTE.</p>
+      </div>
+
+      <form id="orderForm" class="p-6 sm:p-10 space-y-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div>
+            <label for="orderNama" class="block text-sm font-semibold text-slate-700 mb-1.5">Nama Pemesan / Instansi <span class="text-red-500">*</span></label>
+            <input type="text" id="orderNama" required placeholder="Contoh: Rina Wijaya / BEM STT-NF"
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none">
+          </div>
+          <div>
+            <label for="orderTelepon" class="block text-sm font-semibold text-slate-700 mb-1.5">No. WhatsApp / Telepon <span class="text-red-500">*</span></label>
+            <input type="tel" id="orderTelepon" required placeholder="0812-xxxx-xxxx"
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none">
+          </div>
+          <div>
+            <label for="orderPaket" class="block text-sm font-semibold text-slate-700 mb-1.5">Pilih Paket Catering <span class="text-red-500">*</span></label>
+            <select id="orderPaket" required
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none">
+            </select>
+          </div>
+          <div>
+            <label for="orderJumlah" class="block text-sm font-semibold text-slate-700 mb-1.5">Jumlah Porsi / Box <span class="text-red-500">*</span></label>
+            <input type="number" id="orderJumlah" min="1" value="30" required
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none">
+            <p id="minOrderHint" class="text-xs text-slate-500 mt-1">Minimal pemesanan sesuai paket terpilih.</p>
+          </div>
+          <div>
+            <label for="orderTanggal" class="block text-sm font-semibold text-slate-700 mb-1.5">Tanggal Acara <span class="text-red-500">*</span></label>
+            <input type="date" id="orderTanggal" required
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none">
+          </div>
+          <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4 flex flex-col justify-center">
+            <span class="text-xs font-semibold uppercase text-amber-800">Estimasi Total Pembayaran</span>
+            <span id="orderTotalPreview" class="text-2xl font-extrabold text-brand-700 mt-0.5">Rp 0</span>
+          </div>
+        </div>
+
+        <div>
+          <label for="orderAlamat" class="block text-sm font-semibold text-slate-700 mb-1.5">Alamat Pengiriman Lengkap <span class="text-red-500">*</span></label>
+          <input type="text" id="orderAlamat" required placeholder="Jl. Lenteng Agung Raya No. 20, Depok / Jakarta Selatan"
+            class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none">
+        </div>
+
+        <div>
+          <label for="orderCatatan" class="block text-sm font-semibold text-slate-700 mb-1.5">Catatan Tambahan (Jam Antar / Request Menu)</label>
+          <textarea id="orderCatatan" rows="3" placeholder="Contoh: Dikirim pukul 08.30 WIB, sambal dipisah..."
+            class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none"></textarea>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+          <p class="text-xs text-slate-500"><i class="fa-solid fa-shield-halved text-emerald-600 mr-1"></i> Prototype terhubung ke Dashboard AdminLTE via localStorage.</p>
+          <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold shadow-lg transition">
+            <i class="fa-solid fa-paper-plane mr-2"></i>Kirim Pesanan Sekarang
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Modal Konfirmasi Pesanan -->
+  <div id="orderModal" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl text-center space-y-4">
+      <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 mx-auto flex items-center justify-center text-3xl">
+        <i class="fa-solid fa-circle-check"></i>
+      </div>
+      <h3 class="text-2xl font-extrabold text-slate-900">Pesanan Berhasil Dikirim!</h3>
+      <p id="orderSuccessDetail" class="text-sm text-slate-600 leading-relaxed"></p>
+      <div class="flex flex-col sm:flex-row gap-2.5 pt-2">
+        <a href="admin/pesanan.html" class="flex-1 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold">
+          Lihat di AdminLTE
+        </a>
+        <button onclick="document.getElementById('orderModal').classList.add('hidden')" class="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 text-sm font-semibold hover:bg-slate-50">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 py-10 mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+      <div>
+        <div class="font-bold text-white text-lg mb-2">RasaNusantara Catering</div>
+        <p class="text-slate-400">Prototype Project Desain UI/UX Pemrograman Web (Topik 15: Sistem Informasi Pemesanan Catering dan Konsumsi) — STT Terpadu Nurul Fikri.</p>
+      </div>
+      <div>
+        <div class="font-bold text-white mb-2">Navigasi Cepat</div>
+        <ul class="space-y-1.5 text-slate-400">
+          <li><a href="wireframes.html" class="hover:text-amber-400">Desain 6 Wireframe UI/UX</a></li>
+          <li><a href="login.html" class="hover:text-amber-400">Halaman Login User</a></li>
+          <li><a href="admin/index.html" class="hover:text-amber-400">Dashboard Backend AdminLTE</a></li>
+          <li><a href="laporan-template.html" class="hover:text-amber-400">Template Laporan Dokumen</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-bold text-white mb-2">Hubungi Dapur Kami</div>
+        <p class="text-slate-400">Jl. Raya Lenteng Agung No. 20, Jakarta Selatan</p>
+        <p class="text-slate-400 mt-1">WhatsApp: 0812-3456-7890 • Senin–Minggu 06.00–20.00 WIB</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/store.js"></script>
+  <script>
+    // Mobile Menu Toggle
+    document.getElementById('mobileMenuBtn').addEventListener('click', function () {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+
+    // User Session Navbar
+    (function initUserNav() {
+      const user = CateringStore.getCurrentUser();
+      const area = document.getElementById('userNavArea');
+      if (user) {
+        area.innerHTML =
+          '<span class="hidden sm:inline-flex items-center px-3 py-1.5 rounded-xl bg-amber-50 text-brand-700 text-xs font-bold border border-amber-200">' +
+          '<i class="fa-solid fa-user-check mr-1.5"></i>' + user.nama +
+          '</span>' +
+          '<button onclick="logoutUser()" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-stone-200 hover:bg-stone-300 text-slate-700">Keluar</button>';
+        if (document.getElementById('orderNama').value === '') {
+          document.getElementById('orderNama').value = user.nama;
+        }
+      }
+    })();
+
+    function logoutUser() {
+      CateringStore.setCurrentUser(null);
+      window.location.reload();
+    }
+
+    // Hero Carousel
+    let currentSlide = 0;
+    const totalSlides = 3;
+    const track = document.getElementById('carouselTrack');
+    const dots = document.querySelectorAll('#carouselDots button');
+
+    function goToSlide(idx) {
+      currentSlide = (idx + totalSlides) % totalSlides;
+      track.style.transform = 'translateX(-' + (currentSlide * 100) + '%)';
+      dots.forEach(function (dot, i) {
+        if (i === currentSlide) {
+          dot.className = 'w-7 h-2.5 rounded-full bg-brand-500 transition-all';
+        } else {
+          dot.className = 'w-2.5 h-2.5 rounded-full bg-white/40 transition-all';
+        }
+      });
+    }
+
+    document.getElementById('prevSlide').addEventListener('click', function () { goToSlide(currentSlide - 1); });
+    document.getElementById('nextSlide').addEventListener('click', function () { goToSlide(currentSlide + 1); });
+    dots.forEach(function (dot) {
+      dot.addEventListener('click', function () { goToSlide(parseInt(dot.dataset.slide, 10)); });
+    });
+    setInterval(function () { goToSlide(currentSlide + 1); }, 5500);
+
+    // Render Paket Catalog & Dropdown
+    let activeKategori = 'Semua';
+    function renderPaket() {
+      const allPaket = CateringStore.getPaketList();
+      const filtered = activeKategori === 'Semua'
+        ? allPaket
+        : allPaket.filter(function (p) { return p.kategori === activeKategori; });
+
+      const grid = document.getElementById('paketGrid');
+      grid.innerHTML = filtered.map(function (p) {
+        const badgeColor = p.status === 'Tersedia' ? 'bg-emerald-100 text-emerald-700' : 'bg-rose-100 text-rose-700';
+        return (
+          '<article class="bg-stone-50 rounded-2xl border border-stone-200 overflow-hidden flex flex-col hover:shadow-lg transition">' +
+            '<div class="relative">' +
+              '<img src="' + (p.gambar || 'assets/img/nasibox.svg') + '" alt="' + p.nama + '" class="w-full h-44 object-cover">' +
+              '<span class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-bold ' + badgeColor + '">' + p.status + '</span>' +
+            '</div>' +
+            '<div class="p-5 flex-1 flex flex-col justify-between space-y-4">' +
+              '<div class="space-y-1.5">' +
+                '<span class="text-[11px] font-bold uppercase tracking-wider text-brand-600">' + p.kategori + '</span>' +
+                '<h3 class="font-bold text-slate-900 text-base leading-snug">' + p.nama + '</h3>' +
+                '<p class="text-xs text-slate-600 leading-relaxed">' + p.deskripsi + '</p>' +
+              '</div>' +
+              '<div class="pt-3 border-t border-stone-200 space-y-3">' +
+                '<div class="flex items-baseline justify-between">' +
+                  '<span class="text-lg font-extrabold text-brand-700">' + CateringStore.formatRupiah(p.harga) + '</span>' +
+                  '<span class="text-[11px] text-slate-500">Min. ' + p.minOrder + ' porsi</span>' +
+                '</div>' +
+                '<button onclick="selectPaketById(\'' + p.id + '\')" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-brand-600 text-white text-xs font-bold transition">' +
+                  'Pilih Paket Ini' +
+                '</button>' +
+              '</div>' +
+            '</div>' +
+          '</article>'
+        );
+      }).join('');
+
+      // Populate Select Dropdown
+      const select = document.getElementById('orderPaket');
+      const currentVal = select.value;
+      select.innerHTML = allPaket.map(function (p) {
+        return '<option value="' + p.id + '" data-harga="' + p.harga + '" data-min="' + p.minOrder + '">' +
+          p.nama + ' (' + CateringStore.formatRupiah(p.harga) + '/porsi)</option>';
+      }).join('');
+      if (currentVal) select.value = currentVal;
+      updateOrderPreview();
+    }
+
+    document.querySelectorAll('.kat-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeKategori = btn.dataset.kat;
+        document.querySelectorAll('.kat-btn').forEach(function (b) {
+          b.className = 'kat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-stone-100 text-slate-700 hover:bg-stone-200';
+        });
+        btn.className = 'kat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-brand-600 text-white';
+        renderPaket();
+      });
+    });
+
+    function selectPaketById(id) {
+      const select = document.getElementById('orderPaket');
+      select.value = id;
+      const opt = select.options[select.selectedIndex];
+      if (opt) {
+        document.getElementById('orderJumlah').value = Math.max(parseInt(opt.dataset.min || '1', 10), 1);
+      }
+      updateOrderPreview();
+      document.getElementById('pesan').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function updateOrderPreview() {
+      const select = document.getElementById('orderPaket');
+      const opt = select.options[select.selectedIndex];
+      const harga = opt ? parseInt(opt.dataset.harga || '0', 10) : 0;
+      const minOrder = opt ? parseInt(opt.dataset.min || '1', 10) : 1;
+      const qty = parseInt(document.getElementById('orderJumlah').value || '0', 10);
+      document.getElementById('minOrderHint').textContent = 'Minimal pemesanan paket ini: ' + minOrder + ' porsi.';
+      document.getElementById('orderTotalPreview').textContent = CateringStore.formatRupiah(harga * qty);
+    }
+
+    document.getElementById('orderPaket').addEventListener('change', updateOrderPreview);
+    document.getElementById('orderJumlah').addEventListener('input', updateOrderPreview);
+
+    // Set default date tomorrow
+    (function setDefaultDate() {
+      const d = new Date(Date.now() + 3 * 86400000);
+      document.getElementById('orderTanggal').value = d.toISOString().split('T')[0];
+    })();
+
+    // Order Form Submit
+    document.getElementById('orderForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const select = document.getElementById('orderPaket');
+      const paketId = select.value;
+      const paketObj = CateringStore.getPaketList().find(function (p) { return p.id === paketId; });
+      const jumlah = parseInt(document.getElementById('orderJumlah').value, 10);
+      const totalHarga = (paketObj ? paketObj.harga : 0) * jumlah;
+
+      const saved = CateringStore.savePesanan({
+        pelanggan: document.getElementById('orderNama').value.trim(),
+        telepon: document.getElementById('orderTelepon').value.trim(),
+        paketId: paketId,
+        namaPaket: paketObj ? paketObj.nama : 'Paket Catering',
+        jumlah: jumlah,
+        totalHarga: totalHarga,
+        tanggalAcara: document.getElementById('orderTanggal').value,
+        alamat: document.getElementById('orderAlamat').value.trim(),
+        catatan: document.getElementById('orderCatatan').value.trim(),
+        status: 'Menunggu'
+      });
+
+      document.getElementById('orderSuccessDetail').innerHTML =
+        'Kode Pesanan: <strong>' + saved.id + '</strong><br>' +
+        'Paket: <strong>' + saved.namaPaket + '</strong> (' + saved.jumlah + ' porsi)<br>' +
+        'Total Estimasi: <strong>' + CateringStore.formatRupiah(saved.totalHarga) + '</strong>';
+      document.getElementById('orderModal').classList.remove('hidden');
+      this.reset();
+      updateOrderPreview();
+    });
+
+    renderPaket();
+
+    // =========================================================================
+    // MULTIMEDIA PROMO: Animated HTML5 Canvas Video + Generated WAV Audio Jingle
+    // =========================================================================
+    (function initMultimedia() {
+      const canvas = document.getElementById('promoCanvas');
+      const ctx = canvas.getContext('2d');
+      let playing = true;
+      let frame = 0;
+      const sceneNames = [
+        'Scene 1/3 • Dapur Higienis & Pengemasan',
+        'Scene 2/3 • Sajian Nusantara Berkualitas',
+        'Scene 3/3 • Pengiriman Tepat Waktu ke Acara'
+      ];
+
+      function drawScene(t) {
+        const w = canvas.width;
+        const h = canvas.height;
+        const totalFrames = 360;
+        const f = t % totalFrames;
+        const sceneIdx = Math.floor(f / 120);
+        document.getElementById('promoSceneLabel').textContent = sceneNames[sceneIdx];
+        document.getElementById('promoProgressBar').style.width = ((f / totalFrames) * 100).toFixed(1) + '%';
+
+        // Background Gradient
+        const grad = ctx.createLinearGradient(0, 0, w, h);
+        if (sceneIdx === 0) {
+          grad.addColorStop(0, '#7c2d12');
+          grad.addColorStop(1, '#ea580c');
+        } else if (sceneIdx === 1) {
+          grad.addColorStop(0, '#064e3b');
+          grad.addColorStop(1, '#059669');
+        } else {
+          grad.addColorStop(0, '#1e293b');
+          grad.addColorStop(1, '#b45309');
+        }
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, w, h);
+
+        // Decorative moving circles
+        for (let i = 0; i < 6; i++) {
+          ctx.beginPath();
+          const cx = ((i * 150 + t * 0.8) % (w + 100)) - 50;
+          const cy = 70 + Math.sin((t * 0.03) + i) * 35 + (i % 2) * 180;
+          ctx.arc(cx, cy, 38 + (i % 3) * 14, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(255,255,255,0.08)';
+          ctx.fill();
+        }
+
+        // Card Center
+        const bob = Math.sin(t * 0.06) * 6;
+        ctx.fillStyle = 'rgba(15, 23, 42, 0.55)';
+        ctx.beginPath();
+        ctx.roundRect(56, 68 + bob, w - 112, 230, 22);
+        ctx.fill();
+
+        ctx.fillStyle = '#fbbf24';
+        ctx.font = 'bold 15px system-ui, sans-serif';
+        ctx.fillText('RASANUSANTARA CATERING • VIDEO PROMO', 92, 112 + bob);
+
+        ctx.fillStyle = '#ffffff';
+        ctx.font = 'bold 30px system-ui, sans-serif';
+        const titles = [
+          'Dimasak Segar Setiap Hari & 100% Halal',
+          'Pilihan Nasi Box, Snack Box & Prasmanan',
+          'Diskon 15% Acara Kampus & Kantor!'
+        ];
+        ctx.fillText(titles[sceneIdx], 92, 162 + bob);
+
+        ctx.fillStyle = '#e2e8f0';
+        ctx.font = '18px system-ui, sans-serif';
+        const subtitles = [
+          'Standar kebersihan tinggi dengan kemasan food-grade modern.',
+          'Mulai dari Rp 18.000/box untuk rapat, seminar, hingga resepsi.',
+          'Pesan online mudah, pantau status pesanan secara real-time.'
+        ];
+        ctx.fillText(subtitles[sceneIdx], 92, 202 + bob);
+
+        // Animated badge
+        ctx.fillStyle = '#f97316';
+        ctx.beginPath();
+        ctx.roundRect(92, 230 + bob, 220, 40, 10);
+        ctx.fill();
+        ctx.fillStyle = '#ffffff';
+        ctx.font = 'bold 15px system-ui, sans-serif';
+        ctx.fillText('Pesan di Form Bawah ↓', 116, 255 + bob);
+      }
+
+      function loop() {
+        if (playing) frame++;
+        drawScene(frame);
+        requestAnimationFrame(loop);
+      }
+      loop();
+
+      document.getElementById('togglePromoVideo').addEventListener('click', function () {
+        playing = !playing;
+        document.getElementById('promoPlayIcon').className = playing ? 'fa-solid fa-pause' : 'fa-solid fa-play';
+      });
+
+      window.setPromoScene = function (idx) {
+        frame = idx * 120;
+        drawScene(frame);
+      };
+
+      // Generate a short, pleasant WAV chime melody in memory for <audio controls>
+      const sampleRate = 22050;
+      const notes = [523.25, 659.25, 783.99, 1046.5, 783.99, 659.25, 587.33, 523.25];
+      const noteDur = 0.32;
+      const totalSamples = Math.floor(sampleRate * notes.length * noteDur);
+      const buffer = new ArrayBuffer(44 + totalSamples * 2);
+      const view = new DataView(buffer);
+
+      function writeStr(offset, str) {
+        for (let i = 0; i < str.length; i++) view.setUint8(offset + i, str.charCodeAt(i));
+      }
+      writeStr(0, 'RIFF');
+      view.setUint32(4, 36 + totalSamples * 2, true);
+      writeStr(8, 'WAVE');
+      writeStr(12, 'fmt ');
+      view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true);
+      view.setUint16(22, 1, true);
+      view.setUint32(24, sampleRate, true);
+      view.setUint32(28, sampleRate * 2, true);
+      view.setUint16(32, 2, true);
+      view.setUint16(34, 16, true);
+      writeStr(36, 'data');
+      view.setUint32(40, totalSamples * 2, true);
+
+      for (let i = 0; i < totalSamples; i++) {
+        const noteIndex = Math.min(notes.length - 1, Math.floor(i / (sampleRate * noteDur)));
+        const localT = (i % Math.floor(sampleRate * noteDur)) / sampleRate;
+        const env = Math.exp(-localT * 5.5);
+        const freq = notes[noteIndex];
+        const sample = Math.sin(2 * Math.PI * freq * localT) * env * 0.35;
+        view.setInt16(44 + i * 2, Math.max(-1, Math.min(1, sample)) * 32767, true);
+      }
+      const blob = new Blob([buffer], { type: 'audio/wav' });
+      document.getElementById('promoAudio').src = URL.createObjectURL(blob);
+    })();
+  </script>
+</body>
+</html>
