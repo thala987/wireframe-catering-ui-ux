@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <filter id="shadow3" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#065f46" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg3)"/>
+  <!-- Kraft Snack Box -->
+  <g filter="url(#shadow3)">
+    <rect x="95" y="95" width="330" height="235" rx="18" fill="#d97706"/>
+    <rect x="112" y="112" width="296" height="201" rx="12" fill="#fef3c7"/>
+  </g>
+  <!-- Risoles Mayo -->
+  <g transform="translate(140,140) rotate(-10)">
+    <rect x="0" y="0" width="110" height="46" rx="18" fill="#f59e0b" stroke="#b45309" stroke-width="3"/>
+    <rect x="8" y="8" width="94" height="30" rx="12" fill="#fbbf24"/>
+  </g>
+  <!-- Lemper Ayam (Daun Pisang) -->
+  <g transform="translate(275,142) rotate(8)">
+    <rect x="0" y="0" width="108" height="42" rx="12" fill="#15803d" stroke="#14532d" stroke-width="2"/>
+    <line x1="18" y1="6" x2="18" y2="36" stroke="#86efac" stroke-width="3"/>
+    <line x1="90" y1="6" x2="90" y2="36" stroke="#86efac" stroke-width="3"/>
+  </g>
+  <!-- Chocolate Brownies -->
+  <g transform="translate(145,222)">
+    <rect x="0" y="0" width="115" height="66" rx="8" fill="#451a03"/>
+    <rect x="0" y="0" width="115" height="18" rx="6" fill="#78350f"/>
+    <circle cx="28" cy="9" r="4" fill="#fef3c7"/>
+    <circle cx="58" cy="9" r="4" fill="#fef3c7"/>
+    <circle cx="88" cy="9" r="4" fill="#fef3c7"/>
+  </g>
+  <!-- Air Mineral Cup -->
+  <g transform="translate(295,212)">
+    <polygon points="10,16 74,16 64,84 20,84" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+    <ellipse cx="42" cy="16" rx="34" ry="8" fill="#bae6fd" stroke="#0284c7" stroke-width="2"/>
+  </g>
+  <!-- Cup of Tea -->
+  <g transform="translate(465,180)">
+    <ellipse cx="55" cy="98" rx="54" ry="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <path d="M16 42 L94 42 L84 94 L26 94 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <ellipse cx="55" cy="42" rx="39" ry="10" fill="#b45309"/>
+    <path d="M92 52 C114 52, 114 82, 86 82" fill="none" stroke="#cbd5e1" stroke-width="6"/>
+  </g>
+  <rect x="24" y="24" width="215" height="34" rx="17" fill="#065f46"/>
+  <text x="131" y="46" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">SNACK BOX RAPAT</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+    <linearGradient id="riceCone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg4)"/>
+  <!-- Bamboo Tampah Tray -->
+  <ellipse cx="320" cy="278" rx="225" ry="98" fill="#b45309" stroke="#78350f" stroke-width="6"/>
+  <ellipse cx="320" cy="274" rx="205" ry="86" fill="#15803d" stroke="#166534" stroke-width="3"/>
+  <!-- Side Dishes around Tumpeng -->
+  <!-- Ayam Goreng -->
+  <ellipse cx="185" cy="295" rx="34" ry="20" fill="#9a3412"/>
+  <ellipse cx="185" cy="292" rx="26" ry="14" fill="#c2410c"/>
+  <!-- Perkedel -->
+  <circle cx="242" cy="322" r="18" fill="#d97706"/><circle cx="272" cy="328" r="17" fill="#b45309"/>
+  <!-- Telur Balado -->
+  <ellipse cx="432" cy="296" rx="20" ry="15" fill="#dc2626"/>
+  <ellipse cx="462" cy="280" rx="20" ry="15" fill="#ef4444"/>
+  <!-- Urap / Sayur -->
+  <ellipse cx="378" cy="324" rx="34" ry="16" fill="#22c55e"/>
+  <ellipse cx="170" cy="252" rx="28" ry="14" fill="#84cc16"/>
+  <!-- Nasi Kuning Cone (Tumpeng) -->
+  <polygon points="320,66 238,266 402,266" fill="url(#riceCone)" stroke="#a16207" stroke-width="2"/>
+  <ellipse cx="320" cy="266" rx="82" ry="22" fill="#eab308"/>
+  <!-- Garnish on top -->
+  <circle cx="320" cy="64" r="10" fill="#ef4444"/>
+  <ellipse cx="308" cy="70" rx="10" ry="5" fill="#22c55e" transform="rotate(-30 308 70)"/>
+  <ellipse cx="332" cy="70" rx="10" ry="5" fill="#22c55e" transform="rotate(30 332 70)"/>
+  <rect x="24" y="24" width="240" height="34" rx="17" fill="#854d0e"/>
+  <text x="144" y="46" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">TUMPENG SYUKURAN</text>
+</svg>

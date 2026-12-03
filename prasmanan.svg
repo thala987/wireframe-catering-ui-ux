@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="35%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="tableCloth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg2)"/>
+  <!-- Warm banquet lights -->
+  <circle cx="160" cy="55" r="42" fill="#fef08a" opacity="0.7"/>
+  <circle cx="320" cy="45" r="50" fill="#fef08a" opacity="0.8"/>
+  <circle cx="480" cy="55" r="42" fill="#fef08a" opacity="0.7"/>
+  <!-- Banquet Table -->
+  <rect x="30" y="255" width="580" height="165" rx="12" fill="url(#tableCloth)"/>
+  <rect x="30" y="255" width="580" height="18" fill="#d97706"/>
+  <!-- Chafing Dish 1 -->
+  <g transform="translate(75,150)">
+    <rect x="18" y="88" width="124" height="16" rx="4" fill="#475569"/>
+    <rect x="8" y="54" width="144" height="36" rx="8" fill="url(#steel)" stroke="#475569" stroke-width="2"/>
+    <path d="M14 54 C14 14, 146 14, 146 54 Z" fill="url(#steel)" stroke="#64748b" stroke-width="2"/>
+    <rect x="66" y="14" width="28" height="10" rx="5" fill="#b45309"/>
+  </g>
+  <!-- Chafing Dish 2 (Center Open Buffet) -->
+  <g transform="translate(240,135)">
+    <rect x="16" y="102" width="148" height="18" rx="4" fill="#475569"/>
+    <rect x="4" y="62" width="172" height="44" rx="10" fill="url(#steel)" stroke="#475569" stroke-width="2"/>
+    <!-- Food inside -->
+    <ellipse cx="90" cy="64" rx="72" ry="18" fill="#9a3412"/>
+    <circle cx="62" cy="62" r="11" fill="#7c2d12"/><circle cx="90" cy="64" r="12" fill="#b45309"/>
+    <circle cx="118" cy="62" r="11" fill="#dc2626"/><circle cx="76" cy="57" r="7" fill="#22c55e"/>
+    <!-- Open Lid -->
+    <path d="M18 46 C26 4, 154 4, 162 46 Z" fill="url(#steel)" stroke="#64748b" stroke-width="2" opacity="0.92"/>
+  </g>
+  <!-- Chafing Dish 3 -->
+  <g transform="translate(425,150)">
+    <rect x="18" y="88" width="124" height="16" rx="4" fill="#475569"/>
+    <rect x="8" y="54" width="144" height="36" rx="8" fill="url(#steel)" stroke="#475569" stroke-width="2"/>
+    <path d="M14 54 C14 14, 146 14, 146 54 Z" fill="url(#steel)" stroke="#64748b" stroke-width="2"/>
+    <rect x="66" y="14" width="28" height="10" rx="5" fill="#b45309"/>
+  </g>
+  <!-- Plates stack -->
+  <ellipse cx="145" cy="318" rx="42" ry="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <ellipse cx="145" cy="311" rx="42" ry="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <ellipse cx="145" cy="304" rx="42" ry="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- Drink dispensers -->
+  <rect x="460" y="280" width="44" height="62" rx="8" fill="#fef08a" stroke="#ca8a04" stroke-width="2"/>
+  <rect x="515" y="280" width="44" height="62" rx="8" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+  <rect x="24" y="24" width="245" height="34" rx="17" fill="#7c2d12"/>
+  <text x="146" y="46" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">PRASMANAN ROYAL BUFFET</text>
+</svg>
