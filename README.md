@@ -62,3 +62,5 @@ Semua fitur Frontend dan Backend sudah saling terhubung menggunakan `localStorag
    - Upload video ke YouTube (Unlisted) atau Google Drive.
 2. **Buat Laporan Dokumen:**
    - Buka `laporan-template.html` di browser, isi nama anggota kelompok & link GitHub/Video langsung di halaman tersebut, tempelkan screenshot, lalu klik **Cetak / Save as PDF** (atau salin ke Microsoft Word).
+
+hi taluy
